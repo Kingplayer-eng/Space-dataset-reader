@@ -1,0 +1,4 @@
+project_id = "dfjwicrlxxayapjybcmt"
+
+[functions.space-fetch]
+verify_jwt = true

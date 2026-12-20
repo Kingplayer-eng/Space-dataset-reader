@@ -1,0 +1,9 @@
+{
+  "name": "DataLens — Offline Dataset Explainer",
+  "short_name": "DataLens",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d9488",
+  "icons": []
+}
